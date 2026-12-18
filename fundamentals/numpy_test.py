@@ -13,10 +13,109 @@ import numpy as np
 
 # new_array = np.zeros([5,3])
 # range_array = np.arange(0,20,3)
-linespace_array = np.linspace(0,7,5)
+# linespace_array = np.linspace(1,7,7)
 # print(new_array)
 # print(range_array)
 # print(linespace_array)
-print(np.ones((3, 1)))
-print(np.ones((1, 4)))
-print(np.ones((3, 1)) + np.ones((1, 4)))
+# print(np.ones((3, 1)))
+# print(np.ones((1, 4)))
+# print(np.ones((3, 1)) + np.ones((1, 4)))
+# print(np.ones_like(np.array([[1, 2, 3], [4, 5, 6]])))
+# print(np.eye(3))
+# print(np.random.rand(3, 4))
+# print(np.zeros_like(np.ndarray((3, 4, 2))))
+# x = np.linspace(1, 2, 1)        # useful to evaluate function at lots of points
+# f = np.sin(x)
+# print(x)
+# print(f)
+
+# a = np.array([[1, 2, 3]])
+# print(a)
+# print(a.sum())
+# print(a.min())
+# print(a.max())
+
+# def f(x, y):
+#     return x + y * 2
+
+# b = np.fromfunction(f, (2, 2), dtype=np.int_)
+# c = np.fromfunction(f, (2, 2), dtype=np.float64)
+# print(b * c)
+# print(b @ c)
+
+# a = np.floor(np.ones_like(np.array([[1, 2], [3, 4]])).reshape(2, 2))
+# print(a)
+# b = np.floor(np.arange(4).reshape(2, 2))
+# print(b)
+# print(np.vstack((a, b)))
+# print(np.hstack((a, b)))
+
+# def average(numbers):
+#     return np.mean(numbers)
+
+# def isEven(number):
+#     return number % 2 == 0
+
+# def celsius_to_fahrenheit(c):
+#     return (c * 9/5) + 32
+
+# def factorial(n):
+#     if n < 0:
+#         raise ValueError("Factorial is not defined for negative numbers.")
+#     elif n == 0 or n == 1:
+#         return 1
+#     else:
+#         return np.prod(np.arange(1, n + 1))
+
+
+# print(factorial(5))  # Output: 120
+
+# def count_words(text):
+#     words = text.split()
+#     return len(words)
+
+# def reverse_string(s):
+#     return s[::-1]
+
+# def is_palindrome(s):
+#     slen = len(s)
+#     # mid = (slen - 1) / 2
+#     # print(mid)
+#     # if slen % 2 ==  0:
+#     #     return "false123"
+#     # else:
+#     print(s[:slen])
+#     print(s[-slen:][::-1])
+#     return s[:slen] == s[-slen:][::-1]
+
+# print(is_palindrome("abcxacba"))  # Output: True
+
+# def count_vowels(s):
+#     vowels = "aeiou"
+#     return sum(1 for char in s.lower() if char in vowels)
+
+# print(count_vowels("Helloaeiou World"))  # Output: 6
+
+# def title_case(s):
+#     words = s.split()
+#     new_words = ""
+#     for word in words:
+#         word = word[0].upper() + word[1:]
+#         new_words += word + " "
+#     return new_words
+
+# print(title_case("hello world! this is capital check"))  # Output: "Hello World"
+
+def find_max(numbers):
+    if len(numbers) == 0:
+        raise ValueError("The list is empty.")
+    elif len(numbers) == 1:
+        return numbers[0]
+    else:
+        max_num = numbers[0]
+        for num in numbers:
+            if num > max_num:
+                max_num = num
+        return max_num
+
+print(find_max([3, -1, -4000, -100, -50, -9]))  # Output: 3
