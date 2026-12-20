@@ -7,11 +7,11 @@ This repository contains small programs and exercises I use while learning Pytho
 - [`fundamentals/count_words.py`](fundamentals/count_words.py) reads `fundamentals/sample.txt`, counts words after converting the text to lowercase, skips a list of common words, and prints up to ten of the most frequent remaining words.
 - [`fundamentals/numpy_test.py`](fundamentals/numpy_test.py) explores NumPy arrays and basic Python functions, including `find_max`.
 
-## Today's learning — 2026-12-18
+## Today's learning — 2026-12-20
 
-- Practiced finding the maximum value in a list by iterating through its values.
-- Handled empty input explicitly by raising `ValueError`, and checked the single-item case.
-- Reviewed NumPy array creation, reshaping, reductions, stacking, and broadcasting in the example file.
+- Practiced list and dictionary exercises, including duplicate removal, even-number totals, word frequency, and dictionary inversion.
+- Worked through the second-largest value and dictionary merging exercises.
+- Continued reviewing NumPy array creation, reshaping, reductions, stacking, and broadcasting.
 
 ## Setup
 

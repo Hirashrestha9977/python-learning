@@ -1,3 +1,5 @@
+import numbers
+
 import numpy as np
 
 # M = np.array([[2, 0], [0, 3]])   # your stretch matrix
@@ -106,16 +108,88 @@ import numpy as np
 
 # print(title_case("hello world! this is capital check"))  # Output: "Hello World"
 
-def find_max(numbers):
-    if len(numbers) == 0:
-        raise ValueError("The list is empty.")
-    elif len(numbers) == 1:
-        return numbers[0]
-    else:
-        max_num = numbers[0]
-        for num in numbers:
-            if num > max_num:
-                max_num = num
-        return max_num
+# def find_max(numbers):
+#     if len(numbers) == 0:
+#         raise ValueError("The list is empty.")
+#     elif len(numbers) == 1:
+#         return numbers[0]
+#     else:
+#         max_num = numbers[0]
+#         for num in numbers:
+#             if num > max_num:
+#                 max_num = num
+#         return max_num
 
-print(find_max([3, -1, -4000, -100, -50, -9]))  # Output: 3
+# print(find_max([3, -1, -4000, -100, -50, -9]))  # Output: 3
+
+# def remove_duplicates(items):
+#     new_items = []
+#     for item in items:
+#         if item in new_items:
+#             continue
+#         else:
+#             new_items.append(item)
+#     return new_items
+
+# print(remove_duplicates([1, 2, 3, 2,5,5,5, 1, 4, 5]))  # Output: [1, 2, 3, 4, 5]
+
+# def sum_of_evens(numbers):
+#     sum = 0
+#     for number in numbers:
+#         if number % 2 == 0:
+#             sum += number
+#     return sum
+
+# print(sum_of_evens([1, 2, 3, 4, 5, 6]))  # Output: 12
+
+# def second_largest(numbers):
+#     if len(numbers) < 2:
+#         raise ValueError("List must contain at least two unique numbers.")
+
+#     first = numbers[0]
+#     second = float
+
+#     for number in numbers:
+#         if number > first:
+#             second = first
+#             first = number
+#         elif first > number > second:
+#             second = number
+
+#     if second == float('-inf'):
+#         raise ValueError("List must contain at least two unique numbers.")
+
+#     return second
+
+# print(second_largest([1,2,3,4,5,6,5,4,3,9,23,1,3]))
+
+# def word_frequency(text):
+#     new_dict = {}
+#     for word in text.lower().split():
+#         word = word.rstrip(".")
+#         if word in new_dict:
+#             new_dict[word] += 1
+#         else:
+#             new_dict[word] = 1
+#     return new_dict
+
+# print(word_frequency("my name is hira shrestha. Hira shrestha is given by my father. my father name is bkt."))
+
+# def invert_dict(d):
+#     new_dict = {}
+#     for key, value in d.items():
+#         new_dict[value] = key
+
+#     return new_dict
+
+# print(invert_dict({'my_name': 'hira', 'my_surname': 'shretha'}))
+
+def merge_dicts(a, b):
+    new_dict = a
+    for key in b.items():
+        print(key)
+        # new_dict[key] = value
+
+    # return new_dict
+
+print(merge_dicts({"ram":"friend", "shayam": "dost"}, {"day": "sunday", "day2": "monday"}))
