@@ -13,6 +13,13 @@ This repository contains small programs and exercises I use while learning Pytho
 - Worked through the second-largest value and dictionary merging exercises.
 - Continued reviewing NumPy array creation, reshaping, reductions, stacking, and broadcasting.
 
+## Today's learning — 2026-12-22
+
+- Practiced pandas Series and DataFrames, including creating data and transposing a DataFrame.
+- Loaded a CSV dataset with `read_csv`, previewed rows, and explored selecting and filtering data with `.loc` and `.iloc`.
+- Added new columns to a DataFrame and practiced generating a reverse index.
+- Reviewed Python `if`/`elif` logic by writing a score-to-grade function.
+
 ## Setup
 
 Install the project dependency from the repository root:
