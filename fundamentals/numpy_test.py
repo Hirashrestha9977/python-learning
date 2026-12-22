@@ -184,12 +184,56 @@ import numpy as np
 
 # print(invert_dict({'my_name': 'hira', 'my_surname': 'shretha'}))
 
-def merge_dicts(a, b):
-    new_dict = a
-    for key in b.items():
-        print(key)
-        # new_dict[key] = value
+# def merge_dicts(a, b):
+#     new_dict = a
+#     for key in b.items():
+#         print(key)
+#         # new_dict[key] = value
 
-    # return new_dict
+#     # return new_dict
 
-print(merge_dicts({"ram":"friend", "shayam": "dost"}, {"day": "sunday", "day2": "monday"}))
+# print(merge_dicts({"ram":"friend", "shayam": "dost"}, {"day": "sunday", "day2": "monday"}))
+
+# def fizzbuzz(n): #the classic exercise
+#     three = 'fizz'
+#     five = 'buzz'
+#     for i in range(1,n + 1):
+#         # print(i)
+#         if i % 3 == 0 and i % 5 == 0:
+#             print(three + five)
+#         elif i % 3 == 0:
+#             print(three)
+#         elif i % 5 == 0:
+#             print(five)
+#         else:
+#             print(i)
+
+
+# fizzbuzz(20)
+
+# def celsius_to_fahrenheit_table(start,end):
+#     new_dict = {}
+#     for value in range(start, end+1):
+#         fahrenheit = value * 9 / 5 + 32
+#         new_dict[value] = fahrenheit
+
+#     return new_dict
+
+# print(celsius_to_fahrenheit_table(1,5))
+
+def grade_from_score(score): #returns "A", "B" and so on using if/elif
+    if score >= 90:
+        return "A+"
+    elif score >= 80:
+        return "A"
+    elif score >= 60:
+        return "B+"
+    elif score >= 50:
+        return "B"
+    elif score >= 30:
+        return "C"
+    else:
+        return "F"
+
+
+print(grade_from_score(30))
